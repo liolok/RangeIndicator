@@ -137,6 +137,9 @@ Click('thurible', 6, 'green')
 -- Anenemy: attack, block birds
 Click('trap_starfish', 1.5, 'pink')
 Click('trap_starfish', 4, 'yellow')
+-- Guard Tower
+Click('vault_pillar_guard_constr', 20, 'green') -- VAULT_PILLAR_GUARD_COMBAT_RANGE
+Click('vault_pillar_guard_dormant', 20, 'green') -- VAULT_PILLAR_GUARD_COMBAT_RANGE
 -- Umbralla: protection (while activated on the ground)
 Click('voidcloth_umbrella', 16, 'green')
 -- Terramite: work
@@ -187,6 +190,8 @@ Place('mushroom_light', 11.5, 'cyan')
 Place('mushroom_light2', 10.7, 'cyan')
 -- Friendly Scarecrow: replace Crow with Canary
 Place('scarecrow', 12)
+-- Guard Tower
+Place('vault_pillar_guard_constr_plans', 20, 'green') -- VAULT_PILLAR_GUARD_COMBAT_RANGE
 -- Pinchin' Winch: salvage, Above-Average Tree Trunk's canopy shade
 Place('winch', { 2, 22 }, 'green')
 

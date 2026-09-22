@@ -57,6 +57,7 @@ Support binding key at bottom of Settings > Controls page.
 - Tentacle: pop up, attack
 - Shadow Thurible: prevent bone cage
 - Anenemy: attack, block birds
+- Guard Tower
 - Umbralla: protection (while activated on the ground)
 - Terramite: work
 - Varg， Possessed Varg: howl and summon hounds
@@ -80,6 +81,7 @@ Support binding key at bottom of Settings > Controls page.
 - Incomplete Experiment: max range of meteors when spawning Celestial Champion
 - Mushlight, Glowcap: max light range
 - Friendly Scarecrow: replace Crow with Canary
+- Guard Tower
 - Pinchin' Winch: salvage, Above-Average Tree Trunk's canopy shade
 
 ### Hover on Inventory Item
