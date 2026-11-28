@@ -108,6 +108,8 @@ Click({ 'phonograph', 'w_radio' }, 8, 'green')
 Click({ 'singingshell_octave3', 'singingshell_octave4', 'singingshell_octave5' }, 2, 'green')
 -- Pig King: The area around must be clear to initiate Wrestling Match
 Click('pigking', 12)
+-- Queen's Torch
+Click('queen_torch', 16)
 -- Rabbit Hole: regrowth
 Click('rabbithole', 20)
 -- Red Mushroom, Green Mushroom, Blue Mushroom: regrowth
@@ -256,6 +258,8 @@ if HOVER_OTHER then
   Hover({ 'trident', 'gnarwail_horn' }, 20, 'green')
   -- Polly Roger's Hat
   Hover('polly_rogershat', 15)
+  -- Queen's Torch
+  Hover('queen_torch', 16)
   -- Webby Whistle
   Hover('spider_whistle', 16, 'green')
   -- W.O.B.O.T.

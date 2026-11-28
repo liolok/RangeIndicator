@@ -45,6 +45,7 @@ Support binding key at bottom of Settings > Controls page.
 - (Superior) Communal Kelp Dish: make Merms respawn faster
 - Gramophone, B.U.D.D.Y., Shell Bell: tend Farm Plants
 - Pig King: The area around must be clear to initiate Wrestling Match
+- Queen's Torch
 - Rabbit Hole: regrowth
 - Red Mushroom, Green Mushroom, Blue Mushroom: regrowth
 - Reeds: regrowth
@@ -98,6 +99,7 @@ Support binding key at bottom of Settings > Controls page.
 - Pan Flute
 - Gramophone, B.U.D.D.Y., Shell Bell, Strident Trident, Gnarwail Horn: tend Farm Plants
 - Polly Roger's Hat
+- Queen's Torch
 - Webby Whistle
 - W.O.B.O.T.
 - Shadow Thurible: prevent bone cage
